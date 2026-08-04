@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Gbemileke Micah (Lekssz)
 
 🎓 MSc Data Science (Distinction) | Kingston University London
-📊 Data Analysis • Machine Learning • Reinforcement Learning • Financial Systems
+📊 Data Analysis • Machine Learning • AI • Reinforcement Learning • Financial Systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gbemileke%20Micah-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/gbemileke-micah)
 [![GitHub](https://img.shields.io/badge/GitHub-Lekssz-black?style=for-the-badge\&logo=github)](https://github.com/Lekssz)
